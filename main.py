@@ -1,8 +1,9 @@
-def sum(a, b):
-    result = a + b
+def sum(a, b, c):
+    result = a + b + c
     return result
 
 x = 5
 y = 10
-total = sum(x, y)
+z = 15
+total = sum(x, y, z)
 print("Сумма:", total)
